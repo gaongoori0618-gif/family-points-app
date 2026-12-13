@@ -1,0 +1,1 @@
+{"crons":[{"path":"/api/cleanup-album","schedule":"*/15 * * * *"}]}
